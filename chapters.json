@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Start here",
+    "file": "docs/start.md"
+  },
+  {
+    "title": "1. Graphical reasoning when facts are missing",
+    "file": "docs/01.md"
+  },
+  {
+    "title": "2. Constructing a model that answers the right questions",
+    "file": "docs/02.md"
+  },
+  {
+    "title": "3. Learning tables and adjusting them over time",
+    "file": "docs/03.md"
+  },
+  {
+    "title": "4. Choosing actions under uncertainty",
+    "file": "docs/04.md"
+  },
+  {
+    "title": "5. Exact and sampled inference in belief networks",
+    "file": "docs/05.md"
+  },
+  {
+    "title": "6. Diagnosing a network’s answers",
+    "file": "docs/06.md"
+  },
+  {
+    "title": "7. Computing rules for sequential decisions",
+    "file": "docs/07.md"
+  }
+]
